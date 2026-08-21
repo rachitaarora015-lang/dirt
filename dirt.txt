@@ -1,2 +1,2 @@
 GitHub and concepts
-GitBash
+GitBash, Git
